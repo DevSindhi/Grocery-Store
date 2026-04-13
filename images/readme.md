@@ -1,0 +1,1 @@
+This folder contains all images that were used in the website and all images and are structured as per requirement.
