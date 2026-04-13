@@ -7,17 +7,21 @@ grocery/
 
 ├── index.php # Home page
 
+├── ajax.php # Ajax file
+
+├── headerscript.php # Headerscript file
+
 ├── about.html # About page
 
 ├── orders.php # Orders page
 
-├── fruits.html # Fruits category
+├── fruits.php # Fruits category
 
-├── vegetables.html # Vegetables category
+├── vegetables.php # Vegetables category
 
-├── bakery.html # Bakery category
+├── bakery.php # Bakery category
 
-├── dairy.html # Dairy category
+├── dairy.php # Dairy category
 
 ├── login.php # User login
 
@@ -35,7 +39,7 @@ grocery/
 
 ├── checkout.php # Checkout process
 
-├── db_connection.php # PostgreSQL database connection
+├── db_connection.php # MySQL database connection
 
 ├── styles.css # CSS file
 
